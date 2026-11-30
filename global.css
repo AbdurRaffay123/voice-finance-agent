@@ -1,0 +1,55 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Generated from src/theme/tokens.ts; a parity test fails if they differ. */
+:root {
+  --vl-bg: 243 247 248;
+  --vl-surface: 255 255 255;
+  --vl-surface-alt: 230 237 239;
+  --vl-line: 210 221 225;
+  --vl-line-strong: 110 127 135;
+  --vl-ink: 16 33 42;
+  --vl-ink-muted: 71 89 99;
+  --vl-primary: 11 95 109;
+  --vl-on-primary: 255 255 255;
+  --vl-primary-soft: 216 236 239;
+  --vl-income: 20 104 47;
+  --vl-income-soft: 220 241 226;
+  --vl-expense: 174 46 19;
+  --vl-expense-soft: 252 229 222;
+  --vl-owed-to-me: 29 76 184;
+  --vl-owed-to-me-soft: 224 232 250;
+  --vl-i-owe: 116 38 159;
+  --vl-i-owe-soft: 241 228 249;
+  --vl-warning: 127 69 0;
+  --vl-warning-soft: 253 235 198;
+  --vl-danger: 163 18 63;
+  --vl-on-danger: 255 255 255;
+  --vl-danger-soft: 251 225 233;
+}
+.dark:root {
+  --vl-bg: 12 20 24;
+  --vl-surface: 21 32 38;
+  --vl-surface-alt: 32 46 53;
+  --vl-line: 46 63 71;
+  --vl-line-strong: 130 149 158;
+  --vl-ink: 237 243 245;
+  --vl-ink-muted: 172 188 195;
+  --vl-primary: 114 209 221;
+  --vl-on-primary: 5 39 45;
+  --vl-primary-soft: 18 54 61;
+  --vl-income: 121 213 150;
+  --vl-income-soft: 20 52 31;
+  --vl-expense: 255 164 140;
+  --vl-expense-soft: 68 33 26;
+  --vl-owed-to-me: 164 192 255;
+  --vl-owed-to-me-soft: 28 45 85;
+  --vl-i-owe: 220 178 255;
+  --vl-i-owe-soft: 57 35 76;
+  --vl-warning: 246 197 111;
+  --vl-warning-soft: 63 47 14;
+  --vl-danger: 255 151 176;
+  --vl-on-danger: 59 0 20;
+  --vl-danger-soft: 69 26 40;
+}
